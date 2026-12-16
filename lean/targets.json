@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-212331-949B-InfinitelyManyFibonacciPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4b088fb83eb7c853aaa99265ebd8e056b879e8171d470b731ceba469a8d2979b",
+      "source": {
+        "revision": "e77bf388934d8fd8edcb1e623777a4da37be9621",
+        "path": "README.md",
+        "sha256": "032cd6af847949d66ef243ecabfb02c12e8709f2ba9a7d86c1040779ffc136a8",
+        "authors": [
+          "Giuseppe Melfi"
+        ],
+        "locator": "Introduction, p. 348, where infinitude of primes in the Fibonacci sequence is explicitly asked.",
+        "prior_credit": "The listed authors are the authors of the cited text. The first proposer and first proposal date are unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many distinct prime numbers that occur in the Fibonacci sequence?",
+          "title": "Infinitude of Fibonacci Primes",
+          "value": "This statement asks for infinitely many distinct prime values of the Fibonacci sequence."
+        },
+        "zh": {
+          "statement": "斐波那契数列中是否有无穷多个互不相同的素数？",
+          "title": "斐波那契素数的无限性",
+          "value": "该命题询问斐波那契数列中是否有无穷多个互不相同的素数值。"
+        }
+      }
+    }
+  }
 }
